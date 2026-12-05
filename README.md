@@ -1,4 +1,4 @@
-Evaluación Sumativa 2, Semana 5
+Evaluación Formativa 5, Semana 7
 
 👤 Autor del proyecto:
 
@@ -10,8 +10,7 @@ Sede: Campus Online
 
 📘 Descripción general del sistema:
 
-La funcion principal de este proyecto es leer los datos ingresados, desempacarlos en clases estructuradas y mostrar los filtros de busqueda solicitados.
-Al ejecutarlos por consola, muestra la cantidad de proveedores, los servicios que ofrecen como hospedaje y restaurantes, y los dias de la semana que se encuentran mas baratos. 
+En el programa Llanquihue Tour de esta semana creamos 3 paquetes ( app, data y model). Cada uno con sus respectivas clases, en ellos llevamos acabo el desarrollo de la mejora de los procesos de Servicios Turisticos de la empresa. Con todo esto, la funcion principal de este proyecto es administrar los servicios agregados en el sistema, mediante la creación de listas, y llamarlos por la incorporación de métodos y finalmente mostrarlos por consola en la clase principal.
 
 
 🧱 Estructura general del proyecto:
@@ -20,23 +19,20 @@ Al ejecutarlos por consola, muestra la cantidad de proveedores, los servicios qu
 
 ├── app/ # Clase principal con el método main
 
-├── model/ # Clases de dominio (Servicios, Proveedor y Horarios)
+├── data/ # Clase de creacion de los metodos y listas (GestorServicios)
 
-├── resources/ # Clases para la carga y lectura de archivos .txt
+├── model/ # Clases de dominio ( - ServicioTuristico
+                                  - RutaGastronomica
+                                    - PaseoLacustre  
+                                    - ExcursionCultural )
 
-├── service/ # Clase Administrador_Proveedores
-
-├── util/ # Clase Lector_Proveedores
 
 ⚙️ Instrucciones:
 
-1. Creamos 5 paquetes en el Source:
+1. Creamos 3 paquetes en el Source:
 
-2. App para el Main. Model para la clases Servicios, Proveedor y Horarios. Resources para guardar los datos.
+2. La clase padre es ServicioTuristico, y las subclases son: RutaGastronomica, PaseoLacustre y ExcursionCultural)
 
-3. En service esta la clase Adminstrador_Proveedores, donde se encuentran los creadores de busqueda por filtro.
+3. En la clase GestorServicios creamos las lista de servicios y los llamamos mediante metodos. 
 
-4. En util esta el Lector_Proveedores que lee el archivo.txt.
-
-5. Y al ejecutar en la clase Main, por consola, muestra los registros ingresados y los filtros de busqueda.
-
+4. Y por ultimo, en la clase Main utilizamos los métodos creados y los ejecutamos por consola.
