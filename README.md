@@ -21,10 +21,7 @@ En el programa Llanquihue Tour de esta semana, creamos 3 paquetes (app, data y m
 
 ├── data/ # Clase de creacion de los metodos y listas (GestorServicios).
 
-├── model/ # Clases de dominio (- ServicioTuristico
-                                  - RutaGastronomica
-                                    - PaseoLacustre  
-                                    - ExcursionCultural)
+├── model/ # Clases de dominio: ServicioTuristico, RutaGastronomica, PaseoLacustre y ExcursionCultural.
 
 
 ⚙️ Instrucciones:
