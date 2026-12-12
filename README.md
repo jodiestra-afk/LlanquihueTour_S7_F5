@@ -1,4 +1,4 @@
-Evaluación Formativa 5, Semana 7
+Evaluación Sumativa 3
 
 👤 Autor del proyecto:
 
@@ -10,26 +10,28 @@ Sede: Campus Online
 
 📘 Descripción general del sistema:
 
-En el programa Llanquihue Tour de esta semana, creamos 3 paquetes (app, data y model). Cada uno con sus respectivas clases, en ellos llevamos acabo el desarrollo de la mejora de los procesos de Servicios Turisticos de la empresa. Con todo esto, la funcion principal de este proyecto es administrar los servicios agregados en el sistema, mediante la creación de listas, y llamarlos por la incorporación de métodos y finalmente mostrarlos por consola en la clase principal.
+En el programa Llanquihue Tour de esta semana, creamos 3 paquetes (ui, data y model). Cada uno con sus respectivas clases, En el paquete ui esta la clase principal: "Main", en ella es donde ejecutaremos mediante una interfaz visual simple. En el paquete data esta la clase que se encarga del trabajo pesado: "GestorRegistro". Y por finalizar esta el paquete model, en ella estan las clases: ExcursionCultural, Guia, Registro, Vehiculo y la interface Registrable.
 
 
 🧱 Estructura general del proyecto:
 
 📁 src/
 
-├── app/ # Clase Main, con el metodo Gestor.
+├── ui/ # Clase Main.
 
-├── data/ # Clase de creacion de los metodos y listas (GestorServicios).
+├── data/ # Clase de GestorServicios
 
-├── model/ # Clases de dominio: ServicioTuristico, RutaGastronomica, PaseoLacustre y ExcursionCultural.
+├── model/ # Clases de dominio: Registrable(interface), Registro, Guía, Vehículo y ExcursionCultural.
 
 
 ⚙️ Instrucciones:
 
 1. Creamos 3 paquetes en el Source:
 
-2. La clase padre es ServicioTuristico, y las subclases son: RutaGastronomica, PaseoLacustre y ExcursionCultural.
+2. La clase padre es Registro, y las subclases son: Guia, Vehiculo y ExcursionCultural.
+  
+4. También creamos la Interface: Registrable. Todas las demás clases en el paquete implementan la Interface mediante la herencia de la superclase Registro.
 
-3. En la clase GestorServicios creamos las lista de servicios y llamamos mediante metodos. 
+5. En la clase GestorRegistro tenemos las listas y el "instance of" solicitado. 
 
-4. Y por ultimo, en la clase Main utilizamos el método "Gestor" y lo ejecutamos por consola.
+6. Y por ultimo, en la clase Main ejecutamos el proyecto mediante la intefaz visual simple JOptionPane.
